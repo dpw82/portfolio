@@ -1,3 +1,13 @@
+---
+layout: project
+title: Automobile Air Conditioning Coolant Analysis
+description: Thermodynamic Analysis of an Automotive Refrigeration System
+technologies:
+  - Thermodynamics
+  - Refrigeration Systems
+  - Engineering Analysis
+featured: false
+---
 
 This project analyzes the thermodynamic performance of an automobile air conditioning system using refrigerant properties and vapor-compression cycle analysis.
 
